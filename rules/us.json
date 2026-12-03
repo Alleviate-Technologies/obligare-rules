@@ -1187,7 +1187,7 @@
       "action": "Hold the board meeting the bylaws require, at least once a year, elect officers and any directors whose terms end, approve the budget, review the Form 990 before it is filed, and keep the minutes.",
       "fee": null,
       "penalty": null,
-      "source": "https://www.irs.gov/charities-non-profits/governance-and-related-topics-501c3-organizations",
+      "source": "https://www.irs.gov/charities-non-profits/irs-training-materials-governance",
       "whereToFile": null,
       "explanation": "A nonprofit's board meets as its bylaws say, at least once a year under every state's nonprofit corporation law, and the Form 990 asks whether the board reviewed the return before it was filed and whether the minutes were kept. Funders read those answers. There is no fixed date; choose the month your bylaws set and add it as your own date with annual recurrence.",
       "providerFiles": false,
@@ -1254,7 +1254,7 @@
       "action": "Give every plan participant the summary annual report, a one page digest of the Form 5500, within nine months after the plan year ends, or two months after an extended Form 5500 is filed.",
       "fee": null,
       "penalty": "Up to $110 a day per participant who asked for it and did not get it, under ERISA's disclosure rules",
-      "source": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/reporting-and-disclosure-guide",
+      "source": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/reporting-and-disclosure-guide-for-employee-benefit-plans",
       "whereToFile": null,
       "explanation": "Every plan that files a Form 5500 also tells its participants what was in it, through the summary annual report, within nine months after the plan year ends, September 30 for a calendar year plan, or two months after the extended filing date if the Form 5500 was extended. Plan providers usually prepare it from the return; the sponsor distributes it, on paper or electronically under the Department of Labor's rules. Plans exempt from the Form 5500 have no summary to give.",
       "providerFiles": false,
@@ -2904,7 +2904,7 @@
       "action": "Alaska boroughs and cities add their own. The state business license renewal is on this calendar. Property tax is municipal: where a borough or city taxes business personal property it sets its own declaration date, for example the Municipality of Anchorage Business Property Assessment Return due April 30, with the first $100,000 exempt from 2026. Alaska has no state sales tax, so a business in one of the municipalities with a sales tax registers and files its sales tax returns with that city or borough. Obligare does not read city and borough sources, so confirm both with yours.",
       "fee": null,
       "penalty": null,
-      "source": "https://www.muni.org/Departments/finance/property_appraisal/Business/Pages/default.aspx",
+      "source": "https://smartfile.muni.org/Filing/FilingType/Info/BUS_PP_2026",
       "whereToFile": null,
       "explanation": "Obligare reads the federal and Alaska sources behind every dated line on the calendar: the statutes and the agency pages. Cities, counties, parishes and towns publish their own ordinances, rates and dates, and no one reads all of them, so this line stands in for that layer rather than claiming to cover it. Where Alaska sets one date and one form for every local office, that filing is a dated line of its own on the calendar; the rest comes from the company's own offices, the city's finance or license department for a business license or a local tax and the county assessor for business personal property. Ask each once, add what they say as your own dates on a saved calendar, and the reminders follow.",
       "providerFiles": false,
@@ -6907,7 +6907,7 @@
       "action": "File the biennial report with the DC Department of Licensing and Consumer Protection and pay the fee ($300).",
       "fee": "$300",
       "penalty": "$100 late fee; revocation after continued failure",
-      "source": "https://dlcp.dc.gov/service/corporations-division",
+      "source": "https://dc.gov/page/fulfill-annual-renewal-and-reporting-requirements",
       "whereToFile": {
         "url": "https://boss.dc.gov/",
         "label": "BOSS, DC's business one stop (DLCP)"
@@ -6948,7 +6948,7 @@
       "action": "File the biennial report with the DC Department of Licensing and Consumer Protection and pay the fee ($300).",
       "fee": "$300",
       "penalty": "$100 late fee; revocation after continued failure",
-      "source": "https://dlcp.dc.gov/service/corporations-division",
+      "source": "https://dc.gov/page/fulfill-annual-renewal-and-reporting-requirements",
       "whereToFile": {
         "url": "https://boss.dc.gov/",
         "label": "BOSS, DC's business one stop (DLCP)"
@@ -6989,7 +6989,7 @@
       "action": "File the biennial report with the DC Department of Licensing and Consumer Protection and pay the fee ($300).",
       "fee": "$300",
       "penalty": "$100 late fee; revocation after continued failure",
-      "source": "https://dlcp.dc.gov/service/corporations-division",
+      "source": "https://dc.gov/page/fulfill-annual-renewal-and-reporting-requirements",
       "whereToFile": {
         "url": "https://boss.dc.gov/",
         "label": "BOSS, DC's business one stop (DLCP)"
@@ -7030,7 +7030,7 @@
       "action": "File the biennial report with the DC Department of Licensing and Consumer Protection and pay the fee ($80).",
       "fee": "$80",
       "penalty": "$50 late fee; revocation after continued failure",
-      "source": "https://dlcp.dc.gov/service/corporations-division",
+      "source": "https://dc.gov/page/fulfill-annual-renewal-and-reporting-requirements",
       "whereToFile": {
         "url": "https://boss.dc.gov/",
         "label": "BOSS, DC's business one stop (DLCP)"
@@ -7112,7 +7112,7 @@
       "action": "File Form D-20 and pay the franchise tax, including the minimum tax even in a loss year.",
       "fee": "Tax on DC net income, $250 minimum ($1,000 if DC gross receipts exceed $1 million)",
       "penalty": "5% a month late, up to 25%, plus interest",
-      "source": "https://otr.cfo.dc.gov/page/corporate-franchise-tax",
+      "source": "https://otr.cfo.dc.gov/page/corporate-business-franchise-tax-forms",
       "whereToFile": {
         "url": "https://mytax.dc.gov/",
         "label": "MyTax.DC.gov"
@@ -7152,7 +7152,7 @@
       "action": "File Form D-30 if the business had DC gross receipts over $12,000.",
       "fee": "Tax on DC net income, $250 minimum ($1,000 if DC gross receipts exceed $1 million)",
       "penalty": "5% a month late, up to 25%, plus interest",
-      "source": "https://otr.cfo.dc.gov/page/unincorporated-business-franchise-tax",
+      "source": "https://otr.cfo.dc.gov/page/unincorporated-business-franchise-tax-forms",
       "whereToFile": {
         "url": "https://mytax.dc.gov/",
         "label": "MyTax.DC.gov"
@@ -8523,7 +8523,7 @@
       "action": "Georgia cities and counties add their own. Every business with a location needs an occupation tax certificate from its city, or from the county outside city limits, renewed each year on the date the local ordinance sets (Atlanta: renew by February 15 and pay by April 1); nonprofits are exempt from the occupation tax by statute. Businesses with equipment, furniture, computers or inventory file the business personal property tax return (Form PT-50P) with the county board of tax assessors by April 1, which is on this calendar. Obligare does not read city and county sources, so confirm with yours.",
       "fee": null,
       "penalty": null,
-      "source": "https://www.gacities.com/gmasite/media/pdf/publications/occupation.pdf",
+      "source": "https://www.gacities.com/resources/gma-publications/occupation-taxes-and-regulatory-fees-make-them-work-for-your-city",
       "whereToFile": null,
       "explanation": "Obligare reads the federal and Georgia sources behind every dated line on the calendar: the statutes and the agency pages. Cities, counties, parishes and towns publish their own ordinances, rates and dates, and no one reads all of them, so this line stands in for that layer rather than claiming to cover it. Where Georgia sets one date and one form for every local office, that filing is a dated line of its own on the calendar; the rest comes from the company's own offices, the city's finance or license department for a business license or a local tax and the county assessor for business personal property. Ask each once, add what they say as your own dates on a saved calendar, and the reminders follow.",
       "providerFiles": false,
@@ -8558,7 +8558,7 @@
       "action": "File the annual report with the Hawaii Department of Commerce and Consumer Affairs and pay the fee ($15).",
       "fee": "$15",
       "penalty": "$10 late fee; administrative dissolution after two years",
-      "source": "https://cca.hawaii.gov/breg/annual-reports/",
+      "source": "https://cca.hawaii.gov/breg/",
       "whereToFile": {
         "url": "https://hbe.ehawaii.gov/",
         "label": "Hawaii Business Express (DCCA)"
@@ -8596,7 +8596,7 @@
       "action": "File the annual report with the Hawaii Department of Commerce and Consumer Affairs and pay the fee ($15).",
       "fee": "$15",
       "penalty": "$10 late fee; administrative dissolution after two years",
-      "source": "https://cca.hawaii.gov/breg/annual-reports/",
+      "source": "https://cca.hawaii.gov/breg/",
       "whereToFile": {
         "url": "https://hbe.ehawaii.gov/",
         "label": "Hawaii Business Express (DCCA)"
@@ -8634,7 +8634,7 @@
       "action": "File the annual report with the Hawaii Department of Commerce and Consumer Affairs and pay the fee ($15).",
       "fee": "$15",
       "penalty": "$10 late fee; administrative dissolution after two years",
-      "source": "https://cca.hawaii.gov/breg/annual-reports/",
+      "source": "https://cca.hawaii.gov/breg/",
       "whereToFile": {
         "url": "https://hbe.ehawaii.gov/",
         "label": "Hawaii Business Express (DCCA)"
@@ -8672,7 +8672,7 @@
       "action": "File the annual report with the Hawaii Department of Commerce and Consumer Affairs and pay the fee: $5 ($2.50 online).",
       "fee": "$5 ($2.50 online)",
       "penalty": "Administrative dissolution after two years",
-      "source": "https://cca.hawaii.gov/breg/annual-reports/",
+      "source": "https://cca.hawaii.gov/breg/",
       "whereToFile": {
         "url": "https://hbe.ehawaii.gov/",
         "label": "Hawaii Business Express (DCCA)"
@@ -12355,7 +12355,7 @@
       "action": "File the annual report with the Louisiana Secretary of State and pay the fee ($30).",
       "fee": "$30",
       "penalty": "Revocation after three years of failure",
-      "source": "https://www.sos.la.gov/BusinessServices/FileBusinessDocuments/Pages/default.aspx",
+      "source": "https://www.sos.la.gov/business-services/frequently-asked-questions",
       "whereToFile": {
         "url": "https://geauxbiz.sos.la.gov/",
         "label": "geauxBIZ (Louisiana Secretary of State)"
@@ -12393,7 +12393,7 @@
       "action": "File the annual report with the Louisiana Secretary of State and pay the fee ($30).",
       "fee": "$30",
       "penalty": "Revocation after three years of failure",
-      "source": "https://www.sos.la.gov/BusinessServices/FileBusinessDocuments/Pages/default.aspx",
+      "source": "https://www.sos.la.gov/business-services/frequently-asked-questions",
       "whereToFile": {
         "url": "https://geauxbiz.sos.la.gov/",
         "label": "geauxBIZ (Louisiana Secretary of State)"
@@ -12431,7 +12431,7 @@
       "action": "File the annual report with the Louisiana Secretary of State and pay the fee ($30).",
       "fee": "$30",
       "penalty": "Revocation after three years of failure",
-      "source": "https://www.sos.la.gov/BusinessServices/FileBusinessDocuments/Pages/default.aspx",
+      "source": "https://www.sos.la.gov/business-services/frequently-asked-questions",
       "whereToFile": {
         "url": "https://geauxbiz.sos.la.gov/",
         "label": "geauxBIZ (Louisiana Secretary of State)"
@@ -12469,7 +12469,7 @@
       "action": "File the annual report with the Louisiana Secretary of State and pay the fee ($10).",
       "fee": "$10",
       "penalty": "Revocation after three years of failure",
-      "source": "https://www.sos.la.gov/BusinessServices/FileBusinessDocuments/Pages/default.aspx",
+      "source": "https://www.sos.la.gov/business-services/frequently-asked-questions",
       "whereToFile": {
         "url": "https://geauxbiz.sos.la.gov/",
         "label": "geauxBIZ (Louisiana Secretary of State)"
@@ -12921,7 +12921,7 @@
       "action": "File the annual report with the Maine Secretary of State and pay the fee ($85).",
       "fee": "$85",
       "penalty": "$50 late fee; administrative dissolution after continued failure",
-      "source": "https://www.maine.gov/sos/cec/corp/annualreports.html",
+      "source": "https://www.maine.gov/sos/corporations-commissions/filing-an-annual-report",
       "whereToFile": {
         "url": "https://www.maine.gov/sos/",
         "label": "Maine Secretary of State"
@@ -12960,7 +12960,7 @@
       "action": "File the annual report with the Maine Secretary of State and pay the fee ($85).",
       "fee": "$85",
       "penalty": "$50 late fee; administrative dissolution after continued failure",
-      "source": "https://www.maine.gov/sos/cec/corp/annualreports.html",
+      "source": "https://www.maine.gov/sos/corporations-commissions/filing-an-annual-report",
       "whereToFile": {
         "url": "https://www.maine.gov/sos/",
         "label": "Maine Secretary of State"
@@ -12999,7 +12999,7 @@
       "action": "File the annual report with the Maine Secretary of State and pay the fee ($85).",
       "fee": "$85",
       "penalty": "$50 late fee; administrative dissolution after continued failure",
-      "source": "https://www.maine.gov/sos/cec/corp/annualreports.html",
+      "source": "https://www.maine.gov/sos/corporations-commissions/filing-an-annual-report",
       "whereToFile": {
         "url": "https://www.maine.gov/sos/",
         "label": "Maine Secretary of State"
@@ -13038,7 +13038,7 @@
       "action": "File the annual report with the Maine Secretary of State and pay the fee ($35).",
       "fee": "$35",
       "penalty": "$50 late fee; administrative dissolution after continued failure",
-      "source": "https://www.maine.gov/sos/cec/corp/annualreports.html",
+      "source": "https://www.maine.gov/sos/corporations-commissions/filing-an-annual-report",
       "whereToFile": {
         "url": "https://www.maine.gov/sos/",
         "label": "Maine Secretary of State"
@@ -13388,7 +13388,7 @@
       "action": "Schedule this year's sexual harassment prevention training for employees working in Maine and keep the attendance records.",
       "fee": null,
       "penalty": null,
-      "source": "https://www.maine.gov/sos/cec/corp/annualreports.html",
+      "source": "https://www.maine.gov/sos/corporations-commissions/filing-an-annual-report",
       "whereToFile": null,
       "explanation": "Maine requires private employers to train employees on preventing sexual harassment. Within one year of hire, for employers with 15 or more employees. The date here is a planning reminder at the start of the year; the legal timing runs from each employee's hire date and the last training.",
       "providerFiles": false,
@@ -13524,7 +13524,7 @@
       "action": "File the annual report and personal property return with the Maryland State Department of Assessments and Taxation and pay the fee ($300).",
       "fee": "$300",
       "penalty": "Late fee starting at $30 and rising with time; forfeiture after continued failure",
-      "source": "https://dat.maryland.gov/businesses/Pages/Annual-Report-and-Personal-Property-Return.aspx",
+      "source": "https://dat.maryland.gov/Pages/sdatforms.aspx",
       "whereToFile": {
         "url": "https://egov.maryland.gov/BusinessExpress",
         "label": "Maryland Business Express"
@@ -13563,7 +13563,7 @@
       "action": "File the annual report and personal property return with the Maryland State Department of Assessments and Taxation and pay the fee ($300).",
       "fee": "$300",
       "penalty": "Late fee starting at $30 and rising with time; forfeiture after continued failure",
-      "source": "https://dat.maryland.gov/businesses/Pages/Annual-Report-and-Personal-Property-Return.aspx",
+      "source": "https://dat.maryland.gov/Pages/sdatforms.aspx",
       "whereToFile": {
         "url": "https://egov.maryland.gov/BusinessExpress",
         "label": "Maryland Business Express"
@@ -13602,7 +13602,7 @@
       "action": "File the annual report and personal property return with the Maryland State Department of Assessments and Taxation and pay the fee ($300).",
       "fee": "$300",
       "penalty": "Late fee starting at $30 and rising with time; forfeiture after continued failure",
-      "source": "https://dat.maryland.gov/businesses/Pages/Annual-Report-and-Personal-Property-Return.aspx",
+      "source": "https://dat.maryland.gov/Pages/sdatforms.aspx",
       "whereToFile": {
         "url": "https://egov.maryland.gov/BusinessExpress",
         "label": "Maryland Business Express"
@@ -13641,7 +13641,7 @@
       "action": "File the annual report and personal property return with the Maryland State Department of Assessments and Taxation.",
       "fee": "No fee for a nonprofit that owns no personal property",
       "penalty": "Late fee if personal property is reported; forfeiture after continued failure",
-      "source": "https://dat.maryland.gov/businesses/Pages/Annual-Report-and-Personal-Property-Return.aspx",
+      "source": "https://dat.maryland.gov/Pages/sdatforms.aspx",
       "whereToFile": {
         "url": "https://egov.maryland.gov/BusinessExpress",
         "label": "Maryland Business Express"
@@ -15274,7 +15274,7 @@
       "action": "File the annual renewal with the Minnesota Secretary of State.",
       "fee": "No fee when filed on time",
       "penalty": "Administrative dissolution; $25 to reinstate",
-      "source": "https://www.sos.mn.gov/business-liens/business-help/annual-renewal/",
+      "source": "https://www.sos.mn.gov/business-liens/business-help/how-to-renew-your-business-filing/",
       "whereToFile": {
         "url": "https://mblsportal.sos.mn.gov/",
         "label": "Minnesota business filings online"
@@ -15313,7 +15313,7 @@
       "action": "File the annual renewal with the Minnesota Secretary of State.",
       "fee": "No fee when filed on time",
       "penalty": "Administrative dissolution; $25 to reinstate",
-      "source": "https://www.sos.mn.gov/business-liens/business-help/annual-renewal/",
+      "source": "https://www.sos.mn.gov/business-liens/business-help/how-to-renew-your-business-filing/",
       "whereToFile": {
         "url": "https://mblsportal.sos.mn.gov/",
         "label": "Minnesota business filings online"
@@ -15352,7 +15352,7 @@
       "action": "File the annual renewal with the Minnesota Secretary of State.",
       "fee": "No fee when filed on time",
       "penalty": "Administrative dissolution; $25 to reinstate",
-      "source": "https://www.sos.mn.gov/business-liens/business-help/annual-renewal/",
+      "source": "https://www.sos.mn.gov/business-liens/business-help/how-to-renew-your-business-filing/",
       "whereToFile": {
         "url": "https://mblsportal.sos.mn.gov/",
         "label": "Minnesota business filings online"
@@ -15391,7 +15391,7 @@
       "action": "File the annual renewal with the Minnesota Secretary of State.",
       "fee": "No fee when filed on time",
       "penalty": "Administrative dissolution; $25 to reinstate",
-      "source": "https://www.sos.mn.gov/business-liens/business-help/annual-renewal/",
+      "source": "https://www.sos.mn.gov/business-liens/business-help/how-to-renew-your-business-filing/",
       "whereToFile": {
         "url": "https://mblsportal.sos.mn.gov/",
         "label": "Minnesota business filings online"
@@ -18800,7 +18800,7 @@
       "action": "File the annual report with the New Jersey Division of Revenue and Enterprise Services and pay the fee ($75).",
       "fee": "$75",
       "penalty": "Revocation after two years of failure",
-      "source": "https://www.nj.gov/treasury/revenue/annualreports.shtml",
+      "source": "https://www.njportal.com/DOR/AnnualReports",
       "whereToFile": {
         "url": "https://www.njportal.com/DOR/AnnualReports/",
         "label": "New Jersey online annual reports"
@@ -18838,7 +18838,7 @@
       "action": "File the annual report with the New Jersey Division of Revenue and Enterprise Services and pay the fee ($75).",
       "fee": "$75",
       "penalty": "Revocation after two years of failure",
-      "source": "https://www.nj.gov/treasury/revenue/annualreports.shtml",
+      "source": "https://www.njportal.com/DOR/AnnualReports",
       "whereToFile": {
         "url": "https://www.njportal.com/DOR/AnnualReports/",
         "label": "New Jersey online annual reports"
@@ -18876,7 +18876,7 @@
       "action": "File the annual report with the New Jersey Division of Revenue and Enterprise Services and pay the fee ($75).",
       "fee": "$75",
       "penalty": "Revocation after two years of failure",
-      "source": "https://www.nj.gov/treasury/revenue/annualreports.shtml",
+      "source": "https://www.njportal.com/DOR/AnnualReports",
       "whereToFile": {
         "url": "https://www.njportal.com/DOR/AnnualReports/",
         "label": "New Jersey online annual reports"
@@ -18914,7 +18914,7 @@
       "action": "File the annual report with the New Jersey Division of Revenue and Enterprise Services and pay the fee ($30).",
       "fee": "$30",
       "penalty": "Revocation after two years of failure",
-      "source": "https://www.nj.gov/treasury/revenue/annualreports.shtml",
+      "source": "https://www.njportal.com/DOR/AnnualReports",
       "whereToFile": {
         "url": "https://www.njportal.com/DOR/AnnualReports/",
         "label": "New Jersey online annual reports"
@@ -19983,7 +19983,7 @@
       "action": "File Form IT-204-LL and pay the annual filing fee based on New York source gross income.",
       "fee": "$25 to $4,500 depending on New York source income",
       "penalty": "$50 a month late up to $1,500, plus interest",
-      "source": "https://www.tax.ny.gov/pit/file/llc_llp.htm",
+      "source": "https://www.tax.ny.gov/pit/efile/annual_filing_fee.htm",
       "whereToFile": {
         "url": "https://www.tax.ny.gov/online/",
         "label": "NY Tax Department Online Services"
@@ -21962,7 +21962,7 @@
       "action": "Renew the charitable organization registration with the Secretary of State on the anniversary of the initial registration, with the financial information from the Form 990.",
       "fee": "$15 to $65, by contributions",
       "penalty": "Expiration and a fine for soliciting while expired",
-      "source": "https://www.sos.ok.gov/charity/Default.aspx",
+      "source": "https://oklahoma.gov/sos/businesses/charitable-organizations.html",
       "whereToFile": {
         "url": "https://oklahoma.gov/sos.html",
         "label": "Oklahoma Secretary of State"
@@ -22336,7 +22336,7 @@
       "action": "File the annual report with the Oregon Secretary of State and pay the fee ($100).",
       "fee": "$100",
       "penalty": "Administrative dissolution 45 days after the due date",
-      "source": "https://sos.oregon.gov/business/Pages/renew.aspx",
+      "source": "https://sos.oregon.gov/business/Pages/obr-annual-report-renewal.aspx",
       "whereToFile": {
         "url": "https://sos.oregon.gov/business/",
         "label": "Oregon Secretary of State, business"
@@ -22374,7 +22374,7 @@
       "action": "File the annual report with the Oregon Secretary of State and pay the fee ($100).",
       "fee": "$100",
       "penalty": "Administrative dissolution 45 days after the due date",
-      "source": "https://sos.oregon.gov/business/Pages/renew.aspx",
+      "source": "https://sos.oregon.gov/business/Pages/obr-annual-report-renewal.aspx",
       "whereToFile": {
         "url": "https://sos.oregon.gov/business/",
         "label": "Oregon Secretary of State, business"
@@ -22412,7 +22412,7 @@
       "action": "File the annual report with the Oregon Secretary of State and pay the fee ($100).",
       "fee": "$100",
       "penalty": "Administrative dissolution 45 days after the due date",
-      "source": "https://sos.oregon.gov/business/Pages/renew.aspx",
+      "source": "https://sos.oregon.gov/business/Pages/obr-annual-report-renewal.aspx",
       "whereToFile": {
         "url": "https://sos.oregon.gov/business/",
         "label": "Oregon Secretary of State, business"
@@ -22450,7 +22450,7 @@
       "action": "File the annual report with the Oregon Secretary of State and pay the fee ($50).",
       "fee": "$50",
       "penalty": "Administrative dissolution 45 days after the due date",
-      "source": "https://sos.oregon.gov/business/Pages/renew.aspx",
+      "source": "https://sos.oregon.gov/business/Pages/obr-annual-report-renewal.aspx",
       "whereToFile": {
         "url": "https://sos.oregon.gov/business/",
         "label": "Oregon Secretary of State, business"
@@ -22976,7 +22976,7 @@
       "action": "File the annual report with the Pennsylvania Department of State and pay the fee ($7).",
       "fee": "$7",
       "penalty": "Administrative dissolution for reports missed from 2027 onward",
-      "source": "https://www.pa.gov/agencies/dos/programs/business-charities/business/annual-reports.html",
+      "source": "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations/annual-reports.html",
       "whereToFile": {
         "url": "https://file.dos.pa.gov/",
         "label": "Pennsylvania business filing services"
@@ -23015,7 +23015,7 @@
       "action": "File the annual report with the Pennsylvania Department of State and pay the fee ($7).",
       "fee": "$7",
       "penalty": "Administrative dissolution for reports missed from 2027 onward",
-      "source": "https://www.pa.gov/agencies/dos/programs/business-charities/business/annual-reports.html",
+      "source": "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations/annual-reports.html",
       "whereToFile": {
         "url": "https://file.dos.pa.gov/",
         "label": "Pennsylvania business filing services"
@@ -23054,7 +23054,7 @@
       "action": "File the annual report with the Pennsylvania Department of State and pay the fee ($7).",
       "fee": "$7",
       "penalty": "Administrative dissolution for reports missed from 2027 onward",
-      "source": "https://www.pa.gov/agencies/dos/programs/business-charities/business/annual-reports.html",
+      "source": "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations/annual-reports.html",
       "whereToFile": {
         "url": "https://file.dos.pa.gov/",
         "label": "Pennsylvania business filing services"
@@ -23093,7 +23093,7 @@
       "action": "File the annual report with the Pennsylvania Department of State.",
       "fee": "No fee for nonprofits",
       "penalty": "Administrative dissolution for reports missed from 2027 onward",
-      "source": "https://www.pa.gov/agencies/dos/programs/business-charities/business/annual-reports.html",
+      "source": "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations/annual-reports.html",
       "whereToFile": {
         "url": "https://file.dos.pa.gov/",
         "label": "Pennsylvania business filing services"
@@ -25369,7 +25369,7 @@
       "action": "Nothing to file for most charities. Texas registers only public safety organizations and their solicitors, veterans organizations that use solicitors, and law enforcement related organizations.",
       "fee": null,
       "penalty": null,
-      "source": "https://www.sos.state.tx.us/other/forms.shtml",
+      "source": "https://www.sos.texas.gov/business/file-manage-search-a-regulated-registration",
       "whereToFile": null,
       "explanation": "Texas has no general charitable solicitation registration. The three categories that register are public safety organizations, veterans organizations that use paid solicitors, and law enforcement related organizations, with the Secretary of State or the Attorney General. Every other charity asking Texans for money files nothing with the state for that purpose, though it still files its Form 990 and holds its franchise tax exemption.",
       "providerFiles": false,
@@ -26071,7 +26071,7 @@
       "action": "File the annual report with the Vermont Secretary of State and pay the fee ($45).",
       "fee": "$45",
       "penalty": "$25 late fee; termination after continued failure",
-      "source": "https://sos.vermont.gov/corporations/",
+      "source": "https://sos.vermont.gov/business-services/business-filings/annualbiennial-reports",
       "whereToFile": {
         "url": "https://bizfilings.vermont.gov/",
         "label": "Vermont Secretary of State, business filings"
@@ -26110,7 +26110,7 @@
       "action": "File the annual report with the Vermont Secretary of State and pay the fee ($35).",
       "fee": "$35",
       "penalty": "$25 late fee; termination after continued failure",
-      "source": "https://sos.vermont.gov/corporations/",
+      "source": "https://sos.vermont.gov/business-services/business-filings/annualbiennial-reports",
       "whereToFile": {
         "url": "https://bizfilings.vermont.gov/",
         "label": "Vermont Secretary of State, business filings"
@@ -26149,7 +26149,7 @@
       "action": "File the annual report with the Vermont Secretary of State and pay the fee ($35).",
       "fee": "$35",
       "penalty": "$25 late fee; termination after continued failure",
-      "source": "https://sos.vermont.gov/corporations/",
+      "source": "https://sos.vermont.gov/business-services/business-filings/annualbiennial-reports",
       "whereToFile": {
         "url": "https://bizfilings.vermont.gov/",
         "label": "Vermont Secretary of State, business filings"
@@ -26190,7 +26190,7 @@
       "action": "File the biennial report with the Vermont Secretary of State and pay the fee ($35).",
       "fee": "$35",
       "penalty": "Termination after continued failure",
-      "source": "https://sos.vermont.gov/corporations/",
+      "source": "https://sos.vermont.gov/business-services/business-filings/annualbiennial-reports",
       "whereToFile": {
         "url": "https://bizfilings.vermont.gov/",
         "label": "Vermont Secretary of State, business filings"
@@ -27645,7 +27645,7 @@
       "action": "File the annual report with the West Virginia Secretary of State and pay the fee ($25).",
       "fee": "$25",
       "penalty": "$50 late fee; administrative dissolution after continued failure",
-      "source": "https://sos.wv.gov/business/Pages/AnnualReports.aspx",
+      "source": "https://sos.wv.gov/business/updates-and-changes/annual-reports",
       "whereToFile": {
         "url": "https://onestop.wv.gov/",
         "label": "Business4WV (West Virginia One Stop)"
@@ -27684,7 +27684,7 @@
       "action": "File the annual report with the West Virginia Secretary of State and pay the fee ($25).",
       "fee": "$25",
       "penalty": "$50 late fee; administrative dissolution after continued failure",
-      "source": "https://sos.wv.gov/business/Pages/AnnualReports.aspx",
+      "source": "https://sos.wv.gov/business/updates-and-changes/annual-reports",
       "whereToFile": {
         "url": "https://onestop.wv.gov/",
         "label": "Business4WV (West Virginia One Stop)"
@@ -27723,7 +27723,7 @@
       "action": "File the annual report with the West Virginia Secretary of State and pay the fee ($25).",
       "fee": "$25",
       "penalty": "$50 late fee; administrative dissolution after continued failure",
-      "source": "https://sos.wv.gov/business/Pages/AnnualReports.aspx",
+      "source": "https://sos.wv.gov/business/updates-and-changes/annual-reports",
       "whereToFile": {
         "url": "https://onestop.wv.gov/",
         "label": "Business4WV (West Virginia One Stop)"
@@ -27762,7 +27762,7 @@
       "action": "File the annual report with the West Virginia Secretary of State and pay the fee ($25).",
       "fee": "$25",
       "penalty": "$25 late fee; administrative dissolution after continued failure",
-      "source": "https://sos.wv.gov/business/Pages/AnnualReports.aspx",
+      "source": "https://sos.wv.gov/business/updates-and-changes/annual-reports",
       "whereToFile": {
         "url": "https://onestop.wv.gov/",
         "label": "Business4WV (West Virginia One Stop)"
@@ -27804,7 +27804,7 @@
       "action": "Renew the charitable organization registration with the Secretary of State on the anniversary of the initial registration, with the Form 990; an audit is required above $500,000 in contributions.",
       "fee": "$15 under $1 million in contributions, $50 above",
       "penalty": "Expiration and civil penalties for soliciting while expired",
-      "source": "https://sos.wv.gov/business/Pages/CharFormsFees.aspx",
+      "source": "https://sos.wv.gov/charitable-organizations-professional-fundraiser-forms-and-fees",
       "whereToFile": {
         "url": "https://onestop.wv.gov/",
         "label": "Business4WV (West Virginia One Stop)"
@@ -28719,7 +28719,7 @@
       "action": "File the annual report and license tax with the Wyoming Secretary of State and pay the fee ($60 minimum, or $0.0002 per dollar of assets located in Wyoming).",
       "fee": "$60 minimum, or $0.0002 per dollar of assets located in Wyoming",
       "penalty": "Administrative dissolution 60 days after the due date",
-      "source": "https://sos.wyo.gov/Business/AnnualReport.aspx",
+      "source": "https://wyobiz.wyo.gov/Business/AnnualReport.aspx",
       "whereToFile": {
         "url": "https://wyobiz.wyo.gov/",
         "label": "WyoBiz (Wyoming Secretary of State)"
@@ -28757,7 +28757,7 @@
       "action": "File the annual report and license tax with the Wyoming Secretary of State and pay the fee ($60 minimum, or $0.0002 per dollar of assets located in Wyoming).",
       "fee": "$60 minimum, or $0.0002 per dollar of assets located in Wyoming",
       "penalty": "Administrative dissolution 60 days after the due date",
-      "source": "https://sos.wyo.gov/Business/AnnualReport.aspx",
+      "source": "https://wyobiz.wyo.gov/Business/AnnualReport.aspx",
       "whereToFile": {
         "url": "https://wyobiz.wyo.gov/",
         "label": "WyoBiz (Wyoming Secretary of State)"
@@ -28795,7 +28795,7 @@
       "action": "File the annual report and license tax with the Wyoming Secretary of State and pay the fee ($60 minimum, or $0.0002 per dollar of assets located in Wyoming).",
       "fee": "$60 minimum, or $0.0002 per dollar of assets located in Wyoming",
       "penalty": "Administrative dissolution 60 days after the due date",
-      "source": "https://sos.wyo.gov/Business/AnnualReport.aspx",
+      "source": "https://wyobiz.wyo.gov/Business/AnnualReport.aspx",
       "whereToFile": {
         "url": "https://wyobiz.wyo.gov/",
         "label": "WyoBiz (Wyoming Secretary of State)"
@@ -28833,7 +28833,7 @@
       "action": "File the annual report with the Wyoming Secretary of State and pay the fee ($25).",
       "fee": "$25",
       "penalty": "Administrative dissolution 60 days after the due date",
-      "source": "https://sos.wyo.gov/Business/AnnualReport.aspx",
+      "source": "https://wyobiz.wyo.gov/Business/AnnualReport.aspx",
       "whereToFile": {
         "url": "https://wyobiz.wyo.gov/",
         "label": "WyoBiz (Wyoming Secretary of State)"
@@ -29013,7 +29013,7 @@
       "action": "Wyoming counties and cities add their own. The personal property statement due to the county assessor by March 1 is on this calendar; from 2026 the first $75,000 of business property in each county is exempt, but the statement is still filed. Wyoming has no general local business license, though cities such as Casper license specific trades. Obligare does not read city and county sources, so confirm with yours.",
       "fee": null,
       "penalty": null,
-      "source": "https://casperwy.gov/business/licenses_and_permits/Businesslicenses",
+      "source": "https://www.casperwy.gov/business_detail_T11_R17.php",
       "whereToFile": null,
       "explanation": "Obligare reads the federal and Wyoming sources behind every dated line on the calendar: the statutes and the agency pages. Cities, counties, parishes and towns publish their own ordinances, rates and dates, and no one reads all of them, so this line stands in for that layer rather than claiming to cover it. Where Wyoming sets one date and one form for every local office, that filing is a dated line of its own on the calendar; the rest comes from the company's own offices, the city's finance or license department for a business license or a local tax and the county assessor for business personal property. Ask each once, add what they say as your own dates on a saved calendar, and the reminders follow.",
       "providerFiles": false,
