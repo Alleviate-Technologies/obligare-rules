@@ -1,7 +1,7 @@
 {
   "name": "Obligare US rules pack",
-  "version": "2026.11.2",
-  "published": "2026-11-20",
+  "version": "2026.12.1",
+  "published": "2026-12-05",
   "license": "CC BY 4.0. Free to use with attribution to Obligare (obligare.com).",
   "repository": "https://github.com/Alleviate-Technologies/obligare-rules",
   "url": "https://obligare.com/rules/us.json",
@@ -2094,7 +2094,7 @@
       "schedule": {
         "kind": "fiscal",
         "monthsAfterFYE": 3,
-        "day": "last"
+        "day": 28
       },
       "roll": "none",
       "applies": {
@@ -2112,12 +2112,12 @@
       "penalty": "Up to $5,000 per violation for soliciting while unregistered",
       "source": "https://www.alabamaag.gov/licensing-registration/charitable-organizations/",
       "whereToFile": null,
-      "explanation": "A charity that asks Alabama residents for contributions registers with the Attorney General before it starts and renews every year within 90 days after its fiscal year ends, March 31 for a calendar year. The fee is $25. Religious organizations, schools, and charities raising under $25,000 a year with no paid fundraisers are exempt.",
+      "explanation": "A charity that asks Alabama residents for contributions registers with the Attorney General before it starts and renews every year within 90 days after its fiscal year ends, March 31 for a calendar year (March 30 in a leap year); the calendar shows the 28th day of the third month, which is never later than the 90th day for any year end. The fee is $25. Religious organizations, schools, and charities raising under $25,000 a year with no paid fundraisers are exempt.",
       "providerFiles": false,
       "handledBy": "company",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
+      "lastRead": "2026-12-05",
       "url": "https://obligare.com/obligations/alabama-charitable-organization-registration-renewal"
     },
     {
@@ -3569,7 +3569,7 @@
       "schedule": {
         "kind": "fiscal",
         "monthsAfterFYE": 6,
-        "day": "last"
+        "day": 27
       },
       "roll": "none",
       "applies": {
@@ -3582,7 +3582,7 @@
         ]
       },
       "severity": "high",
-      "action": "File the annual charitable organization report with the Secretary of State, with the Form 990, within six months after the fiscal year ends.",
+      "action": "File the annual charitable organization report with the Secretary of State, with the Form 990, within 180 days after the fiscal year ends (by June 27 for a calendar year, the calendar keeping a day or two ahead of the 180th day).",
       "fee": "No fee",
       "penalty": "Civil penalties and an order to stop soliciting",
       "source": "https://www.sos.arkansas.gov/business-commercial-services-bcs/nonprofit-charitable-entities/charitable-entities",
@@ -3590,12 +3590,12 @@
         "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/",
         "label": "Arkansas Secretary of State, business services"
       },
-      "explanation": "A charity that solicits in Arkansas registers with the Secretary of State and files an annual report within six months after its fiscal year ends, June 30 for a calendar year. There is no fee. Religious organizations, schools, and charities raising under $50,000 a year with no paid fundraisers are exempt.",
+      "explanation": "A charity that solicits in Arkansas registers with the Secretary of State and files an annual report no later than 180 days after its fiscal year ends (Act 137 of 2019), June 29 for a calendar year; the calendar shows the 27th day of the sixth month, which is never later than the 180th day. There is no fee. Religious organizations, schools, and charities raising under $50,000 a year with no paid fundraisers are exempt.",
       "providerFiles": false,
       "handledBy": "company",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
+      "lastRead": "2026-12-05",
       "url": "https://obligare.com/obligations/arkansas-charitable-organization-annual-report"
     },
     {
@@ -6907,7 +6907,7 @@
       "action": "File the biennial report with the DC Department of Licensing and Consumer Protection and pay the fee ($300).",
       "fee": "$300",
       "penalty": "$100 late fee; revocation after continued failure",
-      "source": "https://dc.gov/page/fulfill-annual-renewal-and-reporting-requirements",
+      "source": "https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees",
       "whereToFile": {
         "url": "https://boss.dc.gov/",
         "label": "BOSS, DC's business one stop (DLCP)"
@@ -6917,7 +6917,7 @@
       "handledBy": "agent",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
+      "lastRead": "2026-12-05",
       "url": "https://obligare.com/obligations/district-of-columbia-biennial-report-corporation"
     },
     {
@@ -6948,7 +6948,7 @@
       "action": "File the biennial report with the DC Department of Licensing and Consumer Protection and pay the fee ($300).",
       "fee": "$300",
       "penalty": "$100 late fee; revocation after continued failure",
-      "source": "https://dc.gov/page/fulfill-annual-renewal-and-reporting-requirements",
+      "source": "https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees",
       "whereToFile": {
         "url": "https://boss.dc.gov/",
         "label": "BOSS, DC's business one stop (DLCP)"
@@ -6958,7 +6958,7 @@
       "handledBy": "agent",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
+      "lastRead": "2026-12-05",
       "url": "https://obligare.com/obligations/district-of-columbia-biennial-report-llc"
     },
     {
@@ -6989,7 +6989,7 @@
       "action": "File the biennial report with the DC Department of Licensing and Consumer Protection and pay the fee ($300).",
       "fee": "$300",
       "penalty": "$100 late fee; revocation after continued failure",
-      "source": "https://dc.gov/page/fulfill-annual-renewal-and-reporting-requirements",
+      "source": "https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees",
       "whereToFile": {
         "url": "https://boss.dc.gov/",
         "label": "BOSS, DC's business one stop (DLCP)"
@@ -6999,7 +6999,7 @@
       "handledBy": "agent",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
+      "lastRead": "2026-12-05",
       "url": "https://obligare.com/obligations/district-of-columbia-biennial-report-partnership"
     },
     {
@@ -7030,17 +7030,17 @@
       "action": "File the biennial report with the DC Department of Licensing and Consumer Protection and pay the fee ($80).",
       "fee": "$80",
       "penalty": "$50 late fee; revocation after continued failure",
-      "source": "https://dc.gov/page/fulfill-annual-renewal-and-reporting-requirements",
+      "source": "https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees",
       "whereToFile": {
         "url": "https://boss.dc.gov/",
         "label": "BOSS, DC's business one stop (DLCP)"
       },
-      "explanation": "A DC nonprofit corporation files a two year report (Form BRA-25) by April 1 of the year after registration and every second year after that. The fee is $80.",
+      "explanation": "A DC nonprofit corporation files a two year report (Form BRA-25) with the Corporations Division by April 1 of the year after it was formed or registered in DC, and by April 1 of every second year after that. The fee is $80, and $50 more after April 1. A nonprofit formed elsewhere and registered in DC files it too, counting from the year it registered.",
       "providerFiles": false,
       "handledBy": "agent",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
+      "lastRead": "2026-12-05",
       "url": "https://obligare.com/obligations/district-of-columbia-nonprofit-biennial-report"
     },
     {
@@ -7055,7 +7055,8 @@
       "form": null,
       "schedule": {
         "kind": "anniversary",
-        "basis": "exact",
+        "basis": "month-end",
+        "every": 2,
         "of": "registration"
       },
       "roll": "none",
@@ -7069,20 +7070,20 @@
         ]
       },
       "severity": "high",
-      "action": "Renew the charitable solicitation basic business license with the Department of Licensing and Consumer Protection by the end of the month before the registration month, every two years. There is no extension.",
-      "fee": "$99 for two years",
-      "penalty": "Fines for soliciting without a license",
-      "source": "https://dlcp.dc.gov/",
+      "action": "Renew the charitable solicitation basic business license in the DC Business Center by the last day of the month it was issued, two years on (four for a four year license). Renewal opens 90 days before.",
+      "fee": "$99 for two years ($198 for four)",
+      "penalty": "$75 in the first 30 days after expiration, $75 more up to six months, $200 more up to nine months; fines for soliciting without a license",
+      "source": "https://dlcp.dc.gov/node/1618416",
       "whereToFile": {
         "url": "https://boss.dc.gov/",
         "label": "BOSS, DC's business one stop (DLCP)"
       },
-      "explanation": "A charity that solicits in the District holds a charitable solicitation license, issued as a basic business license for two or four years, and renews it by the end of the month before its registration month. The fee is $99 for two years. Charities raising under $25,000 a year run entirely by volunteers are exempt. The license needs a DC registered agent and, for a corporation formed elsewhere, foreign registration with the Corporations Division.",
+      "explanation": "A charity that solicits in the District holds a charitable solicitation license, a basic business license with the charitable solicitation endorsement, issued for two years ($99) or four ($198). It is valid until the last day of the month it was issued, two or four years later, and can be renewed from 90 days before; late renewal costs $75 in the first 30 days, $75 more up to six months and $200 more up to nine months. The date is the charity's own: add the month the license was first issued. Charities raising under $25,000 a year run entirely by volunteers hold the free charitable exempt license instead. The license needs a DC registered agent and, for a corporation formed elsewhere, foreign registration with the Corporations Division.",
       "providerFiles": false,
       "handledBy": "company",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
+      "lastRead": "2026-12-05",
       "url": "https://obligare.com/obligations/dc-charitable-solicitation-license-renewal"
     },
     {
@@ -11266,7 +11267,7 @@
     },
     {
       "id": "us.ks.corp.report",
-      "name": "Kansas annual report",
+      "name": "Kansas information report",
       "jurisdiction": {
         "country": "US",
         "level": "state",
@@ -11275,9 +11276,11 @@
       "agency": "Kansas Secretary of State",
       "form": null,
       "schedule": {
-        "kind": "fiscal",
-        "monthsAfterFYE": 4,
-        "day": 15
+        "kind": "fixed",
+        "month": 4,
+        "day": 15,
+        "every": 2,
+        "parity": "formation"
       },
       "roll": "none",
       "applies": {
@@ -11287,25 +11290,25 @@
         "scope": "registered"
       },
       "severity": "critical",
-      "action": "File the annual report with the Kansas Secretary of State and pay the fee ($50 online).",
-      "fee": "$50 online",
+      "action": "File the information report with the Kansas Secretary of State and pay the fee (Set by the Secretary of State's fee schedule, cut in 2026; the filing screen shows it).",
+      "fee": "Set by the Secretary of State's fee schedule, cut in 2026; the filing screen shows it",
       "penalty": "Forfeiture after 90 days past due",
-      "source": "https://sos.ks.gov/business/business.html",
+      "source": "https://www.sos.ks.gov/Pubs/Businesses/Biennial-Filing.pdf",
       "whereToFile": {
         "url": "https://sos.ks.gov/",
         "label": "Kansas Secretary of State"
       },
-      "explanation": "Kansas requires every corporation registered in the state to file an annual report with the Kansas Secretary of State by the 15th day of the 4th month after the fiscal year ends (April 15 for a calendar year). The fee is $50 online. Miss it and the result is forfeiture after 90 days past due. A company registered in more than one state files this in each of them.",
+      "explanation": "Since January 1, 2024, Kansas businesses file an information report with the Secretary of State every two years instead of every year, by April 15 for a for profit entity, in the years that match the year it was formed: a company formed in an even year files in even years, one formed in an odd year in odd years. A company formed elsewhere and registered in Kansas counts from the year it registered. The Secretary of State cut the report fees in 2026; the current fee shows when filing.",
       "providerFiles": false,
       "handledBy": "agent",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
-      "url": "https://obligare.com/obligations/kansas-annual-report-corporation"
+      "lastRead": "2026-12-05",
+      "url": "https://obligare.com/obligations/kansas-information-report-corporation"
     },
     {
       "id": "us.ks.llc.report",
-      "name": "Kansas annual report",
+      "name": "Kansas information report",
       "jurisdiction": {
         "country": "US",
         "level": "state",
@@ -11314,9 +11317,11 @@
       "agency": "Kansas Secretary of State",
       "form": null,
       "schedule": {
-        "kind": "fiscal",
-        "monthsAfterFYE": 4,
-        "day": 15
+        "kind": "fixed",
+        "month": 4,
+        "day": 15,
+        "every": 2,
+        "parity": "formation"
       },
       "roll": "none",
       "applies": {
@@ -11326,25 +11331,25 @@
         "scope": "registered"
       },
       "severity": "critical",
-      "action": "File the annual report with the Kansas Secretary of State and pay the fee ($50 online).",
-      "fee": "$50 online",
+      "action": "File the information report with the Kansas Secretary of State and pay the fee (Set by the Secretary of State's fee schedule, cut in 2026; the filing screen shows it).",
+      "fee": "Set by the Secretary of State's fee schedule, cut in 2026; the filing screen shows it",
       "penalty": "Forfeiture after 90 days past due",
-      "source": "https://sos.ks.gov/business/business.html",
+      "source": "https://www.sos.ks.gov/Pubs/Businesses/Biennial-Filing.pdf",
       "whereToFile": {
         "url": "https://sos.ks.gov/",
         "label": "Kansas Secretary of State"
       },
-      "explanation": "Kansas requires every LLC registered in the state to file an annual report with the Kansas Secretary of State by the 15th day of the 4th month after the fiscal year ends (April 15 for a calendar year). The fee is $50 online. Miss it and the result is forfeiture after 90 days past due. A company registered in more than one state files this in each of them.",
+      "explanation": "Since January 1, 2024, Kansas businesses file an information report with the Secretary of State every two years instead of every year, by April 15 for a for profit entity, in the years that match the year it was formed: a company formed in an even year files in even years, one formed in an odd year in odd years. A company formed elsewhere and registered in Kansas counts from the year it registered. The Secretary of State cut the report fees in 2026; the current fee shows when filing.",
       "providerFiles": false,
       "handledBy": "agent",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
-      "url": "https://obligare.com/obligations/kansas-annual-report-llc"
+      "lastRead": "2026-12-05",
+      "url": "https://obligare.com/obligations/kansas-information-report-llc"
     },
     {
       "id": "us.ks.lp.report",
-      "name": "Kansas annual report",
+      "name": "Kansas information report",
       "jurisdiction": {
         "country": "US",
         "level": "state",
@@ -11353,9 +11358,11 @@
       "agency": "Kansas Secretary of State",
       "form": null,
       "schedule": {
-        "kind": "fiscal",
-        "monthsAfterFYE": 4,
-        "day": 15
+        "kind": "fixed",
+        "month": 4,
+        "day": 15,
+        "every": 2,
+        "parity": "formation"
       },
       "roll": "none",
       "applies": {
@@ -11365,21 +11372,21 @@
         "scope": "registered"
       },
       "severity": "critical",
-      "action": "File the annual report with the Kansas Secretary of State and pay the fee ($50 online).",
-      "fee": "$50 online",
+      "action": "File the information report with the Kansas Secretary of State and pay the fee (Set by the Secretary of State's fee schedule, cut in 2026; the filing screen shows it).",
+      "fee": "Set by the Secretary of State's fee schedule, cut in 2026; the filing screen shows it",
       "penalty": "Forfeiture after 90 days past due",
-      "source": "https://sos.ks.gov/business/business.html",
+      "source": "https://www.sos.ks.gov/Pubs/Businesses/Biennial-Filing.pdf",
       "whereToFile": {
         "url": "https://sos.ks.gov/",
         "label": "Kansas Secretary of State"
       },
-      "explanation": "Kansas requires every limited partnership or LLP registered in the state to file an annual report with the Kansas Secretary of State by the 15th day of the 4th month after the fiscal year ends (April 15 for a calendar year). The fee is $50 online. Miss it and the result is forfeiture after 90 days past due. A company registered in more than one state files this in each of them. A general partnership that never registered with the state files no annual report in most states; the line is for limited partnerships and LLPs.",
+      "explanation": "Since January 1, 2024, Kansas businesses file an information report with the Secretary of State every two years instead of every year, by April 15 for a for profit entity, in the years that match the year it was formed: a company formed in an even year files in even years, one formed in an odd year in odd years. A company formed elsewhere and registered in Kansas counts from the year it registered. The Secretary of State cut the report fees in 2026; the current fee shows when filing. A general partnership that never registered with the state files no annual report in most states.",
       "providerFiles": false,
       "handledBy": "agent",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
-      "url": "https://obligare.com/obligations/kansas-annual-report-partnership"
+      "lastRead": "2026-12-05",
+      "url": "https://obligare.com/obligations/kansas-information-report-partnership"
     },
     {
       "id": "us.ks.nonprofit.report",
@@ -18520,10 +18527,11 @@
       "agency": "New Hampshire Secretary of State",
       "form": null,
       "schedule": {
-        "kind": "once",
-        "year": 2030,
+        "kind": "fixed",
         "month": 12,
-        "day": 31
+        "day": 31,
+        "every": 5,
+        "parity": "years-ending-0-5"
       },
       "roll": "none",
       "applies": {
@@ -29025,6 +29033,35 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-05",
+      "slug": "two-year-reports-on-every-calendar-and-five-corrections",
+      "title": "Reports due every two or five years now show their next date, and five state rules corrected",
+      "summary": "A report due every second year could fall past the fifteen months a calendar shows and drop out of sight: a District of Columbia nonprofit formed in 2025 that filed its first Two-Year Report in 2026 owes the next one on April 1, 2028, and a calendar built in December 2026 did not show it. Every rule with nothing inside the fifteen months now shows its next date, however far ahead, so a two year report, a two year license and New Hampshire's five year nonprofit report are always on the calendar.\n\nFive rules changed after a state by state check against the agency pages. Kansas has asked businesses for an information report every two years, not every year, since January 1, 2024: due April 15 in the years that match the year the company was formed. The District of Columbia's charitable solicitation license runs two years (or four) to the last day of the month it was issued, not one year to the day. New Hampshire's nonprofit report recurs every fifth year, December 31 of the years ending in 0 and 5. Arkansas's charitable organization report is due 180 days after the fiscal year ends, and Alabama's registration renewal 90 days after: the calendar now shows a date that is never later than either.",
+      "obligationIds": [
+        "us.dc.charity",
+        "us.ks.corp.report",
+        "us.ks.llc.report",
+        "us.ks.lp.report",
+        "us.nh.nonprofit.report",
+        "us.ar.charity",
+        "us.al.charity",
+        "us.dc.nonprofit.report",
+        "us.dc.corp.report",
+        "us.dc.llc.report"
+      ],
+      "all": true,
+      "mail": false,
+      "jurisdictions": [
+        "DC",
+        "KS",
+        "NH",
+        "AR",
+        "AL"
+      ],
+      "source": "https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees",
+      "action": "A District of Columbia charity: add the month your charitable solicitation license was issued, and the renewal takes its place. A Kansas company: the report is now every other year; check the year on your calendar."
+    },
     {
       "date": "2026-11-20",
       "slug": "w-8-forms-and-the-form-1042-question",
