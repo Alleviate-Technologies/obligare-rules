@@ -1,7 +1,7 @@
 {
   "name": "Obligare US rules pack",
-  "version": "2026.12.1",
-  "published": "2026-12-05",
+  "version": "2026.12.2",
+  "published": "2026-12-06",
   "license": "CC BY 4.0. Free to use with attribution to Obligare (obligare.com).",
   "repository": "https://github.com/Alleviate-Technologies/obligare-rules",
   "url": "https://obligare.com/rules/us.json",
@@ -27639,8 +27639,8 @@
       "form": null,
       "schedule": {
         "kind": "fixed",
-        "month": 7,
-        "day": 1
+        "month": 6,
+        "day": 30
       },
       "roll": "none",
       "applies": {
@@ -27658,12 +27658,12 @@
         "url": "https://onestop.wv.gov/",
         "label": "Business4WV (West Virginia One Stop)"
       },
-      "explanation": "West Virginia annual reports are filed between January 1 and July 1 with the Secretary of State. The fee is $25.",
+      "explanation": "West Virginia annual reports are filed between January 1 and June 30 with the Secretary of State, every year after the year the company registered. The fee is $25.",
       "providerFiles": false,
       "handledBy": "agent",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
+      "lastRead": "2026-12-06",
       "url": "https://obligare.com/obligations/west-virginia-annual-report-corporation"
     },
     {
@@ -27678,8 +27678,8 @@
       "form": null,
       "schedule": {
         "kind": "fixed",
-        "month": 7,
-        "day": 1
+        "month": 6,
+        "day": 30
       },
       "roll": "none",
       "applies": {
@@ -27697,12 +27697,12 @@
         "url": "https://onestop.wv.gov/",
         "label": "Business4WV (West Virginia One Stop)"
       },
-      "explanation": "West Virginia requires every LLC registered in the state to file an annual report with the West Virginia Secretary of State by July 1 each year. The fee is $25. Miss it and the result is $50 late fee; administrative dissolution after continued failure. A company registered in more than one state files this in each of them.",
+      "explanation": "West Virginia requires every LLC registered in the state to file an annual report with the West Virginia Secretary of State by June 30 each year. The fee is $25. Miss it and the result is $50 late fee; administrative dissolution after continued failure. A company registered in more than one state files this in each of them.",
       "providerFiles": false,
       "handledBy": "agent",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
+      "lastRead": "2026-12-06",
       "url": "https://obligare.com/obligations/west-virginia-annual-report-llc"
     },
     {
@@ -27717,8 +27717,8 @@
       "form": null,
       "schedule": {
         "kind": "fixed",
-        "month": 7,
-        "day": 1
+        "month": 6,
+        "day": 30
       },
       "roll": "none",
       "applies": {
@@ -27736,12 +27736,12 @@
         "url": "https://onestop.wv.gov/",
         "label": "Business4WV (West Virginia One Stop)"
       },
-      "explanation": "West Virginia requires every limited partnership or LLP registered in the state to file an annual report with the West Virginia Secretary of State by July 1 each year. The fee is $25. Miss it and the result is $50 late fee; administrative dissolution after continued failure. A company registered in more than one state files this in each of them. A general partnership that never registered with the state files no annual report in most states; the line is for limited partnerships and LLPs.",
+      "explanation": "West Virginia requires every limited partnership or LLP registered in the state to file an annual report with the West Virginia Secretary of State by June 30 each year. The fee is $25. Miss it and the result is $50 late fee; administrative dissolution after continued failure. A company registered in more than one state files this in each of them. A general partnership that never registered with the state files no annual report in most states; the line is for limited partnerships and LLPs.",
       "providerFiles": false,
       "handledBy": "agent",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
+      "lastRead": "2026-12-06",
       "url": "https://obligare.com/obligations/west-virginia-annual-report-partnership"
     },
     {
@@ -27756,8 +27756,8 @@
       "form": null,
       "schedule": {
         "kind": "fixed",
-        "month": 7,
-        "day": 1
+        "month": 6,
+        "day": 30
       },
       "roll": "none",
       "applies": {
@@ -27775,12 +27775,12 @@
         "url": "https://onestop.wv.gov/",
         "label": "Business4WV (West Virginia One Stop)"
       },
-      "explanation": "A West Virginia nonprofit corporation files its annual report between January 1 and July 1 with the Secretary of State, the same window as business corporations. The fee is $25, and the late fee for a nonprofit is $25.",
+      "explanation": "A West Virginia nonprofit corporation files its annual report between January 1 and June 30 with the Secretary of State, the same window as business corporations. The fee is $25, and the late fee for a nonprofit is $25.",
       "providerFiles": false,
       "handledBy": "agent",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-10-22",
+      "lastRead": "2026-12-06",
       "url": "https://obligare.com/obligations/west-virginia-nonprofit-annual-report"
     },
     {
@@ -29033,6 +29033,24 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "slug": "west-virginia-annual-reports-due-june-30",
+      "title": "West Virginia annual reports are due June 30",
+      "summary": "West Virginia's annual report window closes on June 30, not July 1. The Secretary of State's annual reports page sets the window as January 1 to June 30 of each year and names June 30 as the deadline. Corporations, LLCs, limited partnerships and nonprofit corporations registered in West Virginia now show June 30. The $25 fee is unchanged.",
+      "obligationIds": [
+        "us.wv.corp.report",
+        "us.wv.llc.report",
+        "us.wv.lp.report",
+        "us.wv.nonprofit.report"
+      ],
+      "mail": false,
+      "jurisdictions": [
+        "WV"
+      ],
+      "source": "https://sos.wv.gov/business/updates-and-changes/annual-reports",
+      "action": "A West Virginia company or nonprofit: file the annual report by June 30."
+    },
     {
       "date": "2026-12-05",
       "slug": "two-year-reports-on-every-calendar-and-five-corrections",
