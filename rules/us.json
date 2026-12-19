@@ -1,7 +1,7 @@
 {
   "name": "Obligare US rules pack",
-  "version": "2026.12.2",
-  "published": "2026-12-06",
+  "version": "2026.12.3",
+  "published": "2026-12-19",
   "license": "CC BY 4.0. Free to use with attribution to Obligare (obligare.com).",
   "repository": "https://github.com/Alleviate-Technologies/obligare-rules",
   "url": "https://obligare.com/rules/us.json",
@@ -2727,6 +2727,45 @@
       "owner": false,
       "extensionOf": null,
       "lastRead": "2026-10-22",
+      "terms": {
+        "confirmed": true,
+        "options": {
+          "value": [
+            {
+              "years": 1,
+              "fee": "$50"
+            },
+            {
+              "years": 2,
+              "fee": "$100"
+            }
+          ],
+          "source": "https://www.commerce.alaska.gov/web/cbpl/LicenseExpirationDates",
+          "checked": "2026-12-19",
+          "from": "agency"
+        },
+        "renewalFee": {
+          "value": "$50 a year",
+          "source": "https://www.commerce.alaska.gov/web/cbpl/BusinessLicensing/BusinessLicensingFormsFees",
+          "checked": "2026-12-19",
+          "from": "agency"
+        },
+        "due": {
+          "value": "expiry",
+          "source": "https://www.commerce.alaska.gov/web/cbpl/LicenseExpirationDates",
+          "checked": "2026-12-19",
+          "from": "agency"
+        },
+        "window": {
+          "value": {
+            "month": 10,
+            "day": 1
+          },
+          "source": "https://www.commerce.alaska.gov/web/cbpl/LicenseExpirationDates",
+          "checked": "2026-12-19",
+          "from": "agency"
+        }
+      },
       "url": "https://obligare.com/obligations/alaska-business-license-renewal"
     },
     {
@@ -6377,6 +6416,9 @@
       "owner": false,
       "extensionOf": null,
       "lastRead": "2026-10-22",
+      "terms": {
+        "confirmed": false
+      },
       "url": "https://obligare.com/obligations/delaware-business-license-renewal"
     },
     {
@@ -7070,20 +7112,76 @@
         ]
       },
       "severity": "high",
-      "action": "Renew the charitable solicitation basic business license in the DC Business Center by the last day of the month it was issued, two years on (four for a four year license). Renewal opens 90 days before.",
-      "fee": "$99 for two years ($198 for four)",
-      "penalty": "$75 in the first 30 days after expiration, $75 more up to six months, $200 more up to nine months; fines for soliciting without a license",
+      "action": "Renew the charitable solicitation license in the DC Business Center by the last day of the month before it expires. Renewal opens 75 days before expiry, and there are no extensions. Add the license's term and expiry date and the renewal follows it.",
+      "fee": "$99 for two years or $198 for four, the same on renewal",
+      "penalty": "$75 up to 30 days after expiry, $150 in all up to six months, $350 in all up to nine months; after six months lapsed, a new application; fines for soliciting without a license",
       "source": "https://dlcp.dc.gov/node/1618416",
       "whereToFile": {
         "url": "https://boss.dc.gov/",
         "label": "BOSS, DC's business one stop (DLCP)"
       },
-      "explanation": "A charity that solicits in the District holds a charitable solicitation license, a basic business license with the charitable solicitation endorsement, issued for two years ($99) or four ($198). It is valid until the last day of the month it was issued, two or four years later, and can be renewed from 90 days before; late renewal costs $75 in the first 30 days, $75 more up to six months and $200 more up to nine months. The date is the charity's own: add the month the license was first issued. Charities raising under $25,000 a year run entirely by volunteers hold the free charitable exempt license instead. The license needs a DC registered agent and, for a corporation formed elsewhere, foreign registration with the Corporations Division.",
+      "explanation": "A charity that solicits in the District holds a charitable solicitation license, a basic business license with the charitable solicitation endorsement, issued for two years ($99) or four ($198); a renewal costs the same. It runs to the last day of the month it was issued, two or four years later, and the renewal is due by the last day of the month before, with no extensions; it can be filed from 75 days before expiry. A late renewal costs $75 in the first 30 days, $150 up to six months and $350 up to nine months, and a license lapsed more than six months is applied for again. The date is the charity's own: add the license's term and expiry date. Charities raising under $25,000 a year run entirely by volunteers hold the free charitable exempt license instead. The license needs a DC registered agent and, for a corporation formed elsewhere, foreign registration with the Corporations Division.",
       "providerFiles": false,
       "handledBy": "company",
       "owner": false,
       "extensionOf": null,
-      "lastRead": "2026-12-05",
+      "lastRead": "2026-12-19",
+      "terms": {
+        "confirmed": true,
+        "options": {
+          "value": [
+            {
+              "years": 2,
+              "fee": "$99"
+            },
+            {
+              "years": 4,
+              "fee": "$198"
+            }
+          ],
+          "source": "https://dlcp.dc.gov/node/1618416",
+          "checked": "2026-12-19",
+          "from": "agency"
+        },
+        "renewalFee": {
+          "value": "The same as the first license: $99 for two years, $198 for four",
+          "source": "https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees",
+          "checked": "2026-12-19",
+          "from": "agency"
+        },
+        "due": {
+          "value": "prev-month-end",
+          "source": "https://www.harborcompliance.com/district-of-columbia-charitable-registration",
+          "checked": "2026-12-19",
+          "from": "secondary"
+        },
+        "window": {
+          "value": {
+            "daysBefore": 75
+          },
+          "source": "https://dlcp.dc.gov/node/1614431",
+          "checked": "2026-12-19",
+          "from": "agency"
+        },
+        "extensions": {
+          "value": false,
+          "source": "https://www.harborcompliance.com/district-of-columbia-charitable-registration",
+          "checked": "2026-12-19",
+          "from": "secondary"
+        },
+        "latePenalties": {
+          "value": "$75 up to 30 days after expiry, $150 in all up to six months, $350 in all up to nine months; after nine months, referral for enforcement",
+          "source": "https://dlcp.dc.gov/node/1614551",
+          "checked": "2026-12-19",
+          "from": "agency"
+        },
+        "lapse": {
+          "value": "After six months lapsed the license cannot be renewed; the organization applies again, with no late fees on the new application",
+          "source": "https://www.harborcompliance.com/district-of-columbia-charitable-registration",
+          "checked": "2026-12-19",
+          "from": "secondary"
+        }
+      },
       "url": "https://obligare.com/obligations/dc-charitable-solicitation-license-renewal"
     },
     {
@@ -7198,6 +7296,50 @@
       "owner": false,
       "extensionOf": null,
       "lastRead": "2026-10-22",
+      "terms": {
+        "confirmed": true,
+        "options": {
+          "value": [
+            {
+              "years": 2,
+              "fee": "By endorsement"
+            },
+            {
+              "years": 4,
+              "fee": "By endorsement"
+            }
+          ],
+          "source": "https://dlcp.dc.gov/node/1614431",
+          "checked": "2026-12-19",
+          "from": "agency"
+        },
+        "renewalFee": {
+          "value": "The same as the original license fee",
+          "source": "https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees",
+          "checked": "2026-12-19",
+          "from": "agency"
+        },
+        "due": {
+          "value": "expiry",
+          "source": "https://dlcp.dc.gov/service/get-business-license",
+          "checked": "2026-10-30",
+          "from": "agency"
+        },
+        "window": {
+          "value": {
+            "daysBefore": 75
+          },
+          "source": "https://dlcp.dc.gov/node/1614431",
+          "checked": "2026-12-19",
+          "from": "agency"
+        },
+        "latePenalties": {
+          "value": "$75 up to 30 days after expiry, $150 in all up to six months, $350 in all up to nine months; after nine months, referral for enforcement",
+          "source": "https://dlcp.dc.gov/node/1614551",
+          "checked": "2026-12-19",
+          "from": "agency"
+        }
+      },
       "url": "https://obligare.com/obligations/dc-basic-business-license-renewal"
     },
     {
@@ -29033,6 +29175,26 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-19",
+      "slug": "licenses-with-a-choice-of-term",
+      "title": "Licenses with a choice of term: the renewal follows your expiry date",
+      "summary": "Some licenses are issued for a term the holder chooses. The District of Columbia's charitable solicitation license runs two years for $99 or four years for $198, and a renewal costs the same. Until now the calendar counted every DC charity's renewal two years from its registration, which is wrong for a four year license.\n\nThe company page now has a Licenses with a term panel. Enter the term you chose, the license number, and the issue and expiry dates, and the renewal is dated from the expiry: for the DC license, due by the last day of the month before it expires, with no extensions, and open from 75 days before expiry. A late renewal costs $75 in the first 30 days, $150 up to six months and $350 up to nine months, and a license lapsed more than six months is applied for again. The same panel covers DC's basic business license (two or four years), Alaska's business license (one or two years) and Delaware's business license, whose terms are not yet confirmed from the Division of Revenue's own pages. Nothing changes on a calendar until an expiry date is entered.",
+      "obligationIds": [
+        "us.dc.charity",
+        "us.dc.bbl",
+        "us.ak.license",
+        "us.de.business-license"
+      ],
+      "mail": false,
+      "jurisdictions": [
+        "DC",
+        "AK",
+        "DE"
+      ],
+      "source": "https://dlcp.dc.gov/node/1618416",
+      "action": "A DC charity, or a company holding a DC, Alaska or Delaware business license: add the license's term and expiry date on the company page."
+    },
     {
       "date": "2026-12-06",
       "slug": "west-virginia-annual-reports-due-june-30",
