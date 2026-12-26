@@ -1,7 +1,7 @@
 {
   "name": "Obligare US rules pack",
-  "version": "2026.12.3",
-  "published": "2026-12-19",
+  "version": "2026.12.5",
+  "published": "2026-12-23",
   "license": "CC BY 4.0. Free to use with attribution to Obligare (obligare.com).",
   "repository": "https://github.com/Alleviate-Technologies/obligare-rules",
   "url": "https://obligare.com/rules/us.json",
@@ -5101,6 +5101,41 @@
       "url": "https://obligare.com/obligations/colorado-charitable-organization-registration-renewal"
     },
     {
+      "id": "us.co.privacy.requests",
+      "name": "Colorado privacy requests (above the data thresholds)",
+      "jurisdiction": {
+        "country": "US",
+        "level": "state",
+        "state": "CO"
+      },
+      "agency": "Colorado Attorney General",
+      "form": null,
+      "schedule": {
+        "kind": "none"
+      },
+      "roll": "none",
+      "applies": {
+        "legalForms": [
+          "nonprofit"
+        ],
+        "scope": "fundraising-or-home"
+      },
+      "severity": "low",
+      "action": "If you control or process the personal data of 100,000 or more Colorado consumers during a calendar year, or of 25,000 or more while earning revenue or a discount from selling personal data, answer requests to see, correct, delete or download personal data within 45 days.",
+      "fee": null,
+      "penalty": null,
+      "source": "https://www.coag.gov/cpa",
+      "whereToFile": null,
+      "explanation": "The Colorado Attorney General says the Colorado Privacy Act covers organizations that meet these thresholds, nonprofits included. It has been in effect since July 1, 2023. The 45 days can be extended by 45 more where reasonably necessary, if you tell the person why within the first 45. Amendments in force since 2025 add duties on biometric identifiers (HB24-1130, from July 1, 2025) and on minors' data (SB24-041, from October 1, 2025); the minors' duties, and most biometric duties, apply whatever the volume of data.",
+      "providerFiles": false,
+      "handledBy": "company",
+      "owner": false,
+      "extensionOf": null,
+      "lastRead": "2026-12-23",
+      "keepUp": true,
+      "url": "https://obligare.com/obligations/colorado-privacy-requests-above-the-data-thresholds-nonprofit"
+    },
+    {
       "id": "us.co.income.corp",
       "name": "Colorado corporate income tax return",
       "jurisdiction": {
@@ -6383,6 +6418,41 @@
       "url": "https://obligare.com/obligations/delaware-charitable-solicitation-registration-not-required"
     },
     {
+      "id": "us.de.privacy.requests",
+      "name": "Delaware privacy requests (above the data thresholds)",
+      "jurisdiction": {
+        "country": "US",
+        "level": "state",
+        "state": "DE"
+      },
+      "agency": "Delaware Department of Justice",
+      "form": null,
+      "schedule": {
+        "kind": "none"
+      },
+      "roll": "none",
+      "applies": {
+        "legalForms": [
+          "nonprofit"
+        ],
+        "scope": "fundraising-or-home"
+      },
+      "severity": "low",
+      "action": "If in the prior calendar year you controlled or processed the personal data of at least 35,000 Delaware consumers (not counting data used only to complete a payment), or of 10,000 or more while deriving over 20% of gross revenue from selling personal data, answer privacy requests within 45 days. From January 1, 2027, among other changes, the thresholds drop to 10,000, or 5,000 with over 20% of revenue from data sales.",
+      "fee": null,
+      "penalty": null,
+      "source": "https://attorneygeneral.delaware.gov/fraud/personal-data-privacy-portal/frequently-asked-questions/",
+      "whereToFile": null,
+      "explanation": "The Delaware Department of Justice says the Personal Data Privacy Act applies to businesses and nonprofits and took effect on January 1, 2025. The response time and the 2027 thresholds are in Title 6, chapter 12D of the Delaware Code, which also leaves out some organizations and data. The 45 days can be extended by 45 more where reasonably necessary, if you tell the person within the first 45.",
+      "providerFiles": false,
+      "handledBy": "company",
+      "owner": false,
+      "extensionOf": null,
+      "lastRead": "2026-12-23",
+      "keepUp": true,
+      "url": "https://obligare.com/obligations/delaware-privacy-requests-above-the-data-thresholds-nonprofit"
+    },
+    {
       "id": "us.de.business-license",
       "name": "Delaware business license renewal",
       "jurisdiction": {
@@ -6417,7 +6487,22 @@
       "extensionOf": null,
       "lastRead": "2026-10-22",
       "terms": {
-        "confirmed": false
+        "confirmed": false,
+        "options": {
+          "value": [
+            {
+              "years": 1,
+              "fee": ""
+            },
+            {
+              "years": 3,
+              "fee": ""
+            }
+          ],
+          "source": "https://revenue.delaware.gov/business-tax-forms/business-license/",
+          "checked": "2026-10-30",
+          "from": "agency"
+        }
       },
       "url": "https://obligare.com/obligations/delaware-business-license-renewal"
     },
@@ -7114,13 +7199,13 @@
       "severity": "high",
       "action": "Renew the charitable solicitation license in the DC Business Center by the last day of the month before it expires. Renewal opens 75 days before expiry, and there are no extensions. Add the license's term and expiry date and the renewal follows it.",
       "fee": "$99 for two years or $198 for four, the same on renewal",
-      "penalty": "$75 up to 30 days after expiry, $150 in all up to six months, $350 in all up to nine months; after six months lapsed, a new application; fines for soliciting without a license",
+      "penalty": "$75 up to 30 days after expiry, $150 in all up to six months, $350 in all up to nine months; fines for soliciting without a license",
       "source": "https://dlcp.dc.gov/node/1618416",
       "whereToFile": {
         "url": "https://boss.dc.gov/",
         "label": "BOSS, DC's business one stop (DLCP)"
       },
-      "explanation": "A charity that solicits in the District holds a charitable solicitation license, a basic business license with the charitable solicitation endorsement, issued for two years ($99) or four ($198); a renewal costs the same. It runs to the last day of the month it was issued, two or four years later, and the renewal is due by the last day of the month before, with no extensions; it can be filed from 75 days before expiry. A late renewal costs $75 in the first 30 days, $150 up to six months and $350 up to nine months, and a license lapsed more than six months is applied for again. The date is the charity's own: add the license's term and expiry date. Charities raising under $25,000 a year run entirely by volunteers hold the free charitable exempt license instead. The license needs a DC registered agent and, for a corporation formed elsewhere, foreign registration with the Corporations Division.",
+      "explanation": "A charity that solicits in the District holds a charitable solicitation license, a basic business license with the charitable solicitation endorsement, issued for two years ($99) or four ($198); a renewal costs the same. It runs to the last day of the month it was issued, two or four years later, and the renewal is due by the last day of the month before, with no extensions; it can be filed from 75 days before expiry. A late renewal costs $75 in the first 30 days, $150 up to six months and $350 up to nine months. Whether a license lapsed more than six months has to be applied for again is not yet confirmed from the agency's own pages. The date is the charity's own: add the license's term and expiry date. Charities raising under $25,000 a year run entirely by volunteers hold the free charitable exempt license instead. The license needs a DC registered agent and, for a corporation formed elsewhere, foreign registration with the Corporations Division.",
       "providerFiles": false,
       "handledBy": "company",
       "owner": false,
@@ -7176,7 +7261,7 @@
           "from": "agency"
         },
         "lapse": {
-          "value": "After six months lapsed the license cannot be renewed; the organization applies again, with no late fees on the new application",
+          "value": "A license lapsed more than six months may have to be applied for again rather than renewed; this is not yet confirmed from the agency's own pages",
           "source": "https://www.harborcompliance.com/district-of-columbia-charitable-registration",
           "checked": "2026-12-19",
           "from": "secondary"
@@ -7282,7 +7367,7 @@
         "scope": "based"
       },
       "severity": "high",
-      "action": "Keep the basic business license current: it is issued for two or four years and expires on the last day of its issuance month that many years later (issued March 12, 2025, it expires March 31, 2027). Renewal opens 90 days before expiration in the DC Business Center; add the expiration date as your own date.",
+      "action": "Keep the basic business license current: it is issued for two or four years and expires on the last day of its issuance month that many years later (issued March 12, 2025, it expires March 31, 2027). Renewal opens 75 days before expiration in the DC Business Center. Add the license's term and expiry date and the renewal follows it.",
       "fee": "By endorsement; the general business license is about $200 for two years, plus a $70 application fee and the endorsement fee",
       "penalty": "$75 in the first 30 days after expiration, $75 more up to six months, $200 more up to nine months, then enforcement; fines for operating without a license, and the Department can close the business",
       "source": "https://dlcp.dc.gov/service/get-business-license",
@@ -7290,7 +7375,7 @@
         "url": "https://boss.dc.gov/",
         "label": "BOSS, DC's business one stop (DLCP)"
       },
-      "explanation": "Every business operating in the District holds a basic business license from the Department of Licensing and Consumer Protection, with an endorsement for its kind of activity (general business for most offices and services). The license is valid from the date of issuance until the last day of the same month two or four years later, so the date is the company's own; add it as your own date and the reminders follow. The renewal is blocked while the business owes the District more than $1,000 or has an unfiled District tax return, so the Clean Hands check comes first. A corporation or LLC formed elsewhere registers with the Corporations Division first. A charity that solicits in DC holds the charitable solicitation endorsement on the same license.",
+      "explanation": "Every business operating in the District holds a basic business license from the Department of Licensing and Consumer Protection, with an endorsement for its kind of activity (general business for most offices and services). The license is valid from the date of issuance until the last day of the same month two or four years later, so the date is the company's own; add the license's term and expiry date and the renewal follows it. The renewal is blocked while the business owes the District more than $1,000 or has an unfiled District tax return, so the Clean Hands check comes first. A corporation or LLC formed elsewhere registers with the Corporations Division first. A charity that solicits in DC holds the charitable solicitation endorsement on the same license.",
       "providerFiles": false,
       "handledBy": "company",
       "owner": false,
@@ -19120,6 +19205,41 @@
       "url": "https://obligare.com/obligations/new-jersey-charities-registration-renewal"
     },
     {
+      "id": "us.nj.privacy.requests",
+      "name": "New Jersey privacy requests (above the data thresholds)",
+      "jurisdiction": {
+        "country": "US",
+        "level": "state",
+        "state": "NJ"
+      },
+      "agency": "New Jersey Division of Consumer Affairs",
+      "form": null,
+      "schedule": {
+        "kind": "none"
+      },
+      "roll": "none",
+      "applies": {
+        "legalForms": [
+          "nonprofit"
+        ],
+        "scope": "fundraising-or-home"
+      },
+      "severity": "low",
+      "action": "If in a calendar year you control or process the personal data of at least 100,000 New Jersey consumers (not counting data used only to complete a payment), or of 25,000 or more while earning revenue or a discount from selling personal data, answer privacy requests within 45 days.",
+      "fee": null,
+      "penalty": null,
+      "source": "https://njconsumeraffairs.gov/ocp/Pages/NJ-Data-Privacy-Law-FAQ.aspx",
+      "whereToFile": null,
+      "explanation": "New Jersey's data privacy law has been in effect since January 15, 2025, and the Division of Consumer Affairs says nonprofits must comply when they meet the thresholds. The 45 days can be extended by 45 more where reasonably necessary, if you tell the person within the first 45.",
+      "providerFiles": false,
+      "handledBy": "company",
+      "owner": false,
+      "extensionOf": null,
+      "lastRead": "2026-12-23",
+      "keepUp": true,
+      "url": "https://obligare.com/obligations/new-jersey-privacy-requests-above-the-data-thresholds-nonprofit"
+    },
+    {
       "id": "us.nj.income.corp",
       "name": "New Jersey corporate income tax return",
       "jurisdiction": {
@@ -22654,6 +22774,41 @@
       "extensionOf": null,
       "lastRead": "2026-10-22",
       "url": "https://obligare.com/obligations/oregon-charitable-organization-annual-report"
+    },
+    {
+      "id": "us.or.privacy.requests",
+      "name": "Oregon privacy requests (above the data thresholds)",
+      "jurisdiction": {
+        "country": "US",
+        "level": "state",
+        "state": "OR"
+      },
+      "agency": "Oregon Department of Justice",
+      "form": null,
+      "schedule": {
+        "kind": "none"
+      },
+      "roll": "none",
+      "applies": {
+        "legalForms": [
+          "nonprofit"
+        ],
+        "scope": "fundraising-or-home"
+      },
+      "severity": "low",
+      "action": "If in a calendar year you control or process the personal data of at least 100,000 Oregon consumers (not counting data used only to complete a payment), or of 25,000 or more while earning 25% or more of annual gross revenue from selling personal data, answer requests to copy, correct or delete personal data within 45 days.",
+      "fee": null,
+      "penalty": null,
+      "source": "https://www.doj.state.or.us/consumer-protection/for-businesses/privacy-law-faqs-for-nonprofits/",
+      "whereToFile": null,
+      "explanation": "The Oregon Department of Justice says the Oregon Consumer Privacy Act has applied to nonprofits since July 1, 2025. Some data is outside the law, such as information covered by HIPAA. The 45 days can be extended by 45 more where reasonably necessary, if you tell the person within the first 45.",
+      "providerFiles": false,
+      "handledBy": "company",
+      "owner": false,
+      "extensionOf": null,
+      "lastRead": "2026-12-23",
+      "keepUp": true,
+      "url": "https://obligare.com/obligations/oregon-privacy-requests-above-the-data-thresholds-nonprofit"
     },
     {
       "id": "us.or.cat",
@@ -29176,10 +29331,51 @@
   ],
   "changes": [
     {
+      "date": "2026-12-23",
+      "slug": "license-renewals-that-were-missed-stay-on-the-calendar",
+      "title": "A license renewal you missed stays on the calendar",
+      "summary": "When the expiry date on file means a renewal was due before today, the line now stays: Renewal overdue while the license still runs, Expired: renew now after it, with the late fee and lapse terms. An expired license is not assumed renewed, so update the expiry once you have renewed. Delaware's business license offers one or three year terms, not yet confirmed, and the DC basic business license line now states the 75 day renewal window and asks for the term and expiry date.",
+      "obligationIds": [
+        "us.dc.charity",
+        "us.dc.bbl",
+        "us.ak.license",
+        "us.de.business-license"
+      ],
+      "mail": false,
+      "jurisdictions": [
+        "DC",
+        "AK",
+        "DE"
+      ],
+      "source": "https://dlcp.dc.gov/node/1614431",
+      "action": "Check the expiry date on your company page."
+    },
+    {
+      "date": "2026-12-23",
+      "slug": "state-privacy-request-notes-for-nonprofits",
+      "title": "Privacy requests in Colorado, Delaware, New Jersey and Oregon: four notes for nonprofits",
+      "summary": "Four state privacy laws reach nonprofits that handle enough residents' personal data. Each note states its own thresholds and the days allowed to answer a request: Colorado, Delaware (lower thresholds from January 1, 2027), New Jersey and Oregon. The notes carry no date and nothing is filed. They show under No fixed date for a nonprofit based or raising money in the state, so read the thresholds to see whether a note reaches you.",
+      "obligationIds": [
+        "us.co.privacy.requests",
+        "us.de.privacy.requests",
+        "us.nj.privacy.requests",
+        "us.or.privacy.requests"
+      ],
+      "mail": false,
+      "jurisdictions": [
+        "CO",
+        "DE",
+        "NJ",
+        "OR"
+      ],
+      "source": "https://www.coag.gov/cpa",
+      "action": "A nonprofit above a state's thresholds: be ready to answer privacy requests within 45 days."
+    },
+    {
       "date": "2026-12-19",
       "slug": "licenses-with-a-choice-of-term",
       "title": "Licenses with a choice of term: the renewal follows your expiry date",
-      "summary": "Some licenses are issued for a term the holder chooses. The District of Columbia's charitable solicitation license runs two years for $99 or four years for $198, and a renewal costs the same. Until now the calendar counted every DC charity's renewal two years from its registration, which is wrong for a four year license.\n\nThe company page now has a Licenses with a term panel. Enter the term you chose, the license number, and the issue and expiry dates, and the renewal is dated from the expiry: for the DC license, due by the last day of the month before it expires, with no extensions, and open from 75 days before expiry. A late renewal costs $75 in the first 30 days, $150 up to six months and $350 up to nine months, and a license lapsed more than six months is applied for again. The same panel covers DC's basic business license (two or four years), Alaska's business license (one or two years) and Delaware's business license, whose terms are not yet confirmed from the Division of Revenue's own pages. Nothing changes on a calendar until an expiry date is entered.",
+      "summary": "Some licenses are issued for a term the holder chooses. The District of Columbia's charitable solicitation license runs two years for $99 or four years for $198, and a renewal costs the same. Until now the calendar counted every DC charity's renewal two years from its registration, which is wrong for a four year license.\n\nThe company page now has a Licenses with a term panel. Enter the term you chose, the license number, and the issue and expiry dates, and the renewal is dated from the expiry: for the DC license, due by the last day of the month before it expires, with no extensions, and open from 75 days before expiry. A late renewal costs $75 in the first 30 days, $150 up to six months and $350 up to nine months. Whether a license lapsed more than six months has to be applied for again is not yet confirmed from the agency's own pages. The same panel covers DC's basic business license (two or four years), Alaska's business license (one or two years) and Delaware's business license, whose terms are not yet confirmed from the Division of Revenue's own pages. Nothing changes on a calendar until an expiry date is entered.",
       "obligationIds": [
         "us.dc.charity",
         "us.dc.bbl",
